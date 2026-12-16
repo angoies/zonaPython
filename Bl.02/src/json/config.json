@@ -1,0 +1,9 @@
+{
+    "hostname": "servidor-web-01",
+    "ip_publica": "203.0.113.10",
+    "puertos_abiertos": [80, 443],
+    "admin": {
+        "user": "admin",
+        "email": "admin@empresa.com"
+    }
+}
