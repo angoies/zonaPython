@@ -1,0 +1,22 @@
+[
+    {
+        "hostname": "srv-web-01",
+        "ip": "192.168.1.10",
+        "os": "Ubuntu 24.04 LTS"
+    },
+    {
+        "hostname": "srv-db-01",
+        "ip": "192.168.1.20",
+        "os": "Debian 12"
+    },
+    {
+        "hostname": "srv-proxy-01",
+        "ip": "192.168.1.30",
+        "os": "Alpine Linux 3.20"
+    },
+    {
+        "hostname": "srv-backup-01",
+        "ip": "192.168.1.40",
+        "os": "Rocky Linux 9"
+    }
+]
